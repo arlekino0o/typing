@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>typing — тренажёр скорости печати</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>typing</h1>
+    <div class="record">
+      Рекорд <strong id="best">—</strong>
+    </div>
+  </header>
+  <main>
+    <section aria-label="Результаты">
+      <div>Время<strong id="time">00:00</strong></div>
+      <div>Скорость<strong><span id="speed">—</span> <small>WPM</small></strong></div>
+      <div>Точность<strong id="accuracy">—</strong></div>
+    </section>
+    <p id="sample">Загружаем слова…</p>
+    <textarea id="typing" rows="3" aria-label="Введите текст выше" placeholder="Начните печатать здесь…" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" disabled></textarea>
+    <footer>
+      <span id="status" role="status"></span>
+      <button disabled>Начать заново</button>
+    </footer>
+  </main>
+</body>
+</html>
